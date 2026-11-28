@@ -7,7 +7,7 @@ English | [中文](README.zh.md)
 
 I study plant paleogenomics and the population genetics of grapevine and other perennial plants.
 
-The public repositories here mostly contain pipelines and notes for Vitis pangenomes, gene annotation, capture-panel genotyping, and ancient DNA. There is also a publication-figure gallery and a few small analysis tools.
+The public repositories here are mostly notes, catalogues and pipelines for Vitis pangenomes, gene annotation, capture-panel genotyping, and ancient DNA. There is also a book on classic genomics theories, a publication-figure gallery, and a few small analysis tools.
 
 [ORCID 0000-0003-3670-6657](https://orcid.org/0000-0003-3670-6657) | [paper-viz gallery](https://xuzhen-li.github.io/paper-viz/) | [grapeancestry demo](https://xuzhen-li.github.io/grapeancestry/demo/results/ramos2019_np.batch.report.html)
 
@@ -22,7 +22,7 @@ The public repositories here mostly contain pipelines and notes for Vitis pangen
           <img alt="paper-viz: R figure templates" src="assets/card-paper-viz-light.png">
         </picture>
       </a><br>
-      Run the R figure templates in paper-viz to generate vector PDFs and 600 dpi PNGs. There is a browsable web gallery.
+      Run R figure templates to generate vector PDFs and 600 dpi PNGs, with a browsable web gallery.
     </td>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-pangenome">
@@ -36,12 +36,22 @@ The public repositories here mostly contain pipelines and notes for Vitis pangen
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Xuzhen-Li/gene-structure-annotation">gene-structure-annotation</a><br>
-      Build gene models and GFF3 files from a FASTA genome and supporting evidence.
+      <a href="https://github.com/Xuzhen-Li/gene-structure-annotation">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-gene-structure-annotation-dark.png">
+          <img alt="gene-structure-annotation: plant gene models and annotation guide" src="assets/card-gene-structure-annotation-light.png">
+        </picture>
+      </a><br>
+      A study guide and tool catalogue for plant gene structure annotation, using grapevine as the worked example.
     </td>
     <td width="50%">
-      <a href="https://github.com/Xuzhen-Li/gene-function-annotation">gene-function-annotation</a><br>
-      Assign GO, KEGG, and domain labels to protein sequences after structure annotation.
+      <a href="https://github.com/Xuzhen-Li/gene-function-annotation">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-gene-function-annotation-dark.png">
+          <img alt="gene-function-annotation: plant protein function labels" src="assets/card-gene-function-annotation-light.png">
+        </picture>
+      </a><br>
+      A study guide and tool catalogue for plant protein function annotation, using grapevine as the worked example.
     </td>
   </tr>
   <tr>
@@ -52,7 +62,7 @@ The public repositories here mostly contain pipelines and notes for Vitis pangen
           <img alt="grapeancestry: 167K grapevine capture panel companion" src="assets/card-grapeancestry-light.png">
         </picture>
       </a><br>
-      Map new grapevine samples to a frozen 167K capture panel and write interactive HTML reports.
+      Map new grapevine samples to a frozen 167K capture panel and generate interactive HTML reports.
     </td>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-open-directions">
@@ -61,7 +71,27 @@ The public repositories here mostly contain pipelines and notes for Vitis pangen
           <img alt="vitis-open-directions: Grapevine (Vitis) genomics research directions that use public data only, each a runnable plan from download to figures" src="assets/card-vitis-open-directions-light.png">
         </picture>
       </a><br>
-      Grapevine (Vitis) genomics research directions that use public data only, each a runnable plan from download to figures
+      Grapevine (Vitis) genomics research directions using only public data, each structured as a runnable plan from download to figures.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/genomics-theory-book">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-genomics-theory-book-dark.png">
+          <img alt="genomics-theory-book: classic genetics and genomics theories" src="assets/card-genomics-theory-book-light.png">
+        </picture>
+      </a><br>
+      A book on classic genetics and genomics theories, with a reading copy on the <a href="https://github.com/Xuzhen-Li/genomics-theory-book/wiki">Wiki</a>.
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/TE-Lib">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-TE-Lib-dark.png">
+          <img alt="TE-Lib: transposable-element knowledge and workflows" src="assets/card-TE-Lib-light.png">
+        </picture>
+      </a><br>
+      A library of transposable-element knowledge, software and workflows, with grapevine as the worked example.
     </td>
   </tr>
 </table>
@@ -70,24 +100,25 @@ The public repositories here mostly contain pipelines and notes for Vitis pangen
 
 | Topic | Repositories |
 | --- | --- |
-| Pangenome and grapevine genomes | [vitis-pangenome](https://github.com/Xuzhen-Li/vitis-pangenome); [grapevine-plastid](https://github.com/Xuzhen-Li/grapevine-plastid) (in progress); [vitis-te](https://github.com/Xuzhen-Li/vitis-te) (in progress) |
+| Pangenome and grapevine genomes | [vitis-pangenome](https://github.com/Xuzhen-Li/vitis-pangenome); [grapevine-plastid](https://github.com/Xuzhen-Li/grapevine-plastid); [TE-Lib](https://github.com/Xuzhen-Li/TE-Lib) |
 | Genome annotation | [gene-structure-annotation](https://github.com/Xuzhen-Li/gene-structure-annotation); [gene-function-annotation](https://github.com/Xuzhen-Li/gene-function-annotation) |
-| Population genetics | [qbar](https://github.com/Xuzhen-Li/qbar); [TrioConcordance](https://github.com/Xuzhen-Li/TrioConcordance); [genomics-theory-mining](https://github.com/Xuzhen-Li/genomics-theory-mining); [vitis-popgen](https://github.com/Xuzhen-Li/vitis-popgen), a methods catalogue for *Vitis* population structure, gene flow, domestication, selection, demography, and related analyses on public or published data |
+| Population genetics | [qbar](https://github.com/Xuzhen-Li/qbar); [TrioConcordance](https://github.com/Xuzhen-Li/TrioConcordance); [genomics-theory-book](https://github.com/Xuzhen-Li/genomics-theory-book), a book on classic genetics and genomics theories, with a reading copy on the [Wiki](https://github.com/Xuzhen-Li/genomics-theory-book/wiki); [vitis-popgen](https://github.com/Xuzhen-Li/vitis-popgen), a methods catalogue for *Vitis* population structure, gene flow, domestication, selection, demography, and related analyses on public or published data |
 | Capture-panel genotyping | [grapeancestry](https://github.com/Xuzhen-Li/grapeancestry); [grapevine-chip](https://github.com/Xuzhen-Li/grapevine-chip); [gtbs-chip-service-kit](https://github.com/Xuzhen-Li/gtbs-chip-service-kit) |
 | Ancient DNA | [grapevine-adna](https://github.com/Xuzhen-Li/grapevine-adna), a methods catalogue for *Vitis* ancient DNA, covering sampling, clean-room practice, extraction, library preparation, capture or shotgun sequencing, preprocessing, mapping, damage authentication, contamination, low-coverage genotyping, dating, and downstream analyses alongside modern grapes |
-| Open directions | [vitis-open-directions](https://github.com/Xuzhen-Li/vitis-open-directions), grapevine (*Vitis*) genomics research directions that use public data only, each a runnable plan from download to figures |
+| Open directions | [vitis-open-directions](https://github.com/Xuzhen-Li/vitis-open-directions), grapevine (*Vitis*) genomics research directions using only public data, each a runnable plan from download to figures |
 
 ## Tools and skills
 
 | Repository | What it does |
 | --- | --- |
 | [paper-viz](https://github.com/Xuzhen-Li/paper-viz) | R figure templates and schematics with code, simulated data, previews, and a web gallery. |
-| [paper-reading](https://github.com/Xuzhen-Li/paper-reading) | Convert a local research PDF into an illustrated reading note in Chinese. Your PDF library remains local on your machine. |
-| [literature-review-skills](https://github.com/Xuzhen-Li/literature-review-skills) | A literature-review skill suite that pauses at human checkpoints, tying every claim to a source held in the project. |
-| [patent-drafting-skills](https://github.com/Xuzhen-Li/patent-drafting-skills) | Bilingual (Chinese and English) agent skills for drafting invention patents (CN, US, and PCT) and exporting .docx files. |
+| [paper-reading](https://github.com/Xuzhen-Li/paper-reading) | Convert a local research PDF into an illustrated reading note in Chinese while keeping your PDF library on your local machine. |
+| [literature-review-skills](https://github.com/Xuzhen-Li/literature-review-skills) | A literature-review skill suite that pauses at human checkpoints and links each claim to a source stored in the project. |
+| [patent-drafting-skills](https://github.com/Xuzhen-Li/patent-drafting-skills) | Bilingual (Chinese and English) agent skills for writing invention patent text (CN, US, and PCT) and exporting .docx files. |
+| [cnipa-patent-skills](https://github.com/Xuzhen-Li/cnipa-patent-skills) | Chinese-language skills for writing CN invention patent text and exporting a Word working file; see patent-drafting-skills for US and PCT text. |
 | [concept-learning](https://github.com/Xuzhen-Li/concept-learning) | A Cursor skill for writing biology concept lessons and short teaching series. |
-| [famous-people](https://github.com/Xuzhen-Li/famous-people) | A Cursor skill that writes a biologist's scientific career as a long-form Chinese article. |
-| [awesome-astra-science](https://github.com/Xuzhen-Li/awesome-astra-science) | A collection of demos and figures actually generated by AI models. |
+| [famous-people](https://github.com/Xuzhen-Li/famous-people) | Build a cited profile of a researcher from public sources, with line-level citations, to support advisor or collaborator selection. An optional WeChat long-read mode is available. |
+| [awesome-astra-science](https://github.com/Xuzhen-Li/awesome-astra-science) | A collection of demos and figures generated by AI models. |
 | [cursor-state-vscdb](https://github.com/Xuzhen-Li/cursor-state-vscdb) | Notes and scripts for diagnosing macOS Cursor freezes caused by an oversized state.vscdb SQLite file. |
 | [multi-bot-agent-framework](https://github.com/Xuzhen-Li/multi-bot-agent-framework) | A Cursor skill for assigning one role at a time across a shared bot pool. |
 
