@@ -7,14 +7,23 @@
 
 我研究植物古基因组学，以及葡萄和其他多年生植物的群体遗传学。
 
-这里的公开仓库主要是 Vitis 泛基因组、基因注释、捕获面板基因分型和古 DNA 的笔记、目录与分析流程。此外还有一本讲经典基因组学理论的书、一个论文配图库，以及几个小型分析工具。
+这里的公开仓库主要是 Vitis 泛基因组、基因注释、捕获面板基因分型和古 DNA 的笔记、目录与分析流程。此外还有一本讲经典基因组学理论的书、一个论文配图库、几个小型分析工具，以及「天然实验」——一个互动浏览生命树和极端演化物种的网页。
 
-[ORCID 0000-0003-3670-6657](https://orcid.org/0000-0003-3670-6657) | [paper-viz 图库](https://xuzhen-li.github.io/paper-viz/) | [grapeancestry 演示](https://xuzhen-li.github.io/grapeancestry/demo/results/ramos2019_np.batch.report.html)
+[ORCID 0000-0003-3670-6657](https://orcid.org/0000-0003-3670-6657) | [paper-viz 图库](https://xuzhen-li.github.io/paper-viz/) | [grapeancestry 演示](https://xuzhen-li.github.io/grapeancestry/demo/results/ramos2019_np.batch.report.html) | [天然实验](https://xuzhen-li.github.io/natures-experiments/)
 
 ## 精选项目
 
 <table>
   <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/natures-experiments">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-natures-experiments-dark.png">
+          <img alt="natures-experiments：互动生命树、古地球与极端演化物种" src="assets/card-natures-experiments-light.png">
+        </picture>
+      </a><br>
+      把互动生命树、可旋转的古地球、27 个地质纪时间轴和 29 个极端演化代表物种（动物、植物、真菌）放在同一个页面。<a href="https://xuzhen-li.github.io/natures-experiments/">在线探索</a>。
+    </td>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/paper-viz">
         <picture>
@@ -24,6 +33,8 @@
       </a><br>
       运行 R 绘图模板生成矢量 PDF 和 600 dpi PNG，并附带可浏览的网页图库。
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-pangenome">
         <picture>
@@ -33,8 +44,6 @@
       </a><br>
       用于 Vitis 泛基因组图、存在/缺失变异及混合变异剂量分析的脚本与工作流。
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/gene-structure-annotation">
         <picture>
@@ -44,6 +53,8 @@
       </a><br>
       植物基因结构注释的学习指南与工具目录，以葡萄为贯穿示例。
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/gene-function-annotation">
         <picture>
@@ -53,8 +64,6 @@
       </a><br>
       植物蛋白质功能注释的学习指南与工具目录，以葡萄为贯穿示例。
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/grapeancestry">
         <picture>
@@ -64,6 +73,8 @@
       </a><br>
       将新的葡萄样本映射到冻结的 167K 捕获面板，并生成交互式 HTML 报告。
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-open-directions">
         <picture>
@@ -73,8 +84,6 @@
       </a><br>
       仅使用公开数据的葡萄（Vitis）基因组学研究方向，每个都是从下载到出图的可运行方案。
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/genomics-theory-book">
         <picture>
@@ -84,6 +93,8 @@
       </a><br>
       一本讲经典遗传学与基因组学理论的书，阅读副本在 <a href="https://github.com/Xuzhen-Li/genomics-theory-book/wiki">Wiki</a>。
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/TE-Lib">
         <picture>
@@ -92,6 +103,15 @@
         </picture>
       </a><br>
       转座子知识、软件与工作流的资料库，以葡萄为贯穿示例。
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/qbar">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-qbar-dark.png">
+          <img alt="qbar：ADMIXTURE 群体结构条形图" src="assets/card-qbar-light.png">
+        </picture>
+      </a><br>
+      整理 ADMIXTURE Q 文件，在不同 K 之间对齐聚类，并绘制群体结构条形图。
     </td>
   </tr>
 </table>
@@ -105,6 +125,7 @@
 | 群体遗传学 | [qbar](https://github.com/Xuzhen-Li/qbar)；[TrioConcordance](https://github.com/Xuzhen-Li/TrioConcordance)；[genomics-theory-book](https://github.com/Xuzhen-Li/genomics-theory-book)，一本讲经典遗传学与基因组学理论的书，阅读副本在 [Wiki](https://github.com/Xuzhen-Li/genomics-theory-book/wiki)；[vitis-popgen](https://github.com/Xuzhen-Li/vitis-popgen)，面向公开或已发表数据的 *Vitis* 群体结构、基因流、驯化、选择、群体历史及相关分析的方法目录 |
 | 捕获面板基因分型 | [grapeancestry](https://github.com/Xuzhen-Li/grapeancestry)；[grapevine-chip](https://github.com/Xuzhen-Li/grapevine-chip)；[gtbs-chip-service-kit](https://github.com/Xuzhen-Li/gtbs-chip-service-kit) |
 | 古 DNA | [grapevine-adna](https://github.com/Xuzhen-Li/grapevine-adna)，*Vitis* 古 DNA 方法目录，涵盖采样、超净室操作、提取、文库制备、捕获或鸟枪法测序、预处理、比对、损伤鉴定、污染、低深度基因分型、测年以及与现代葡萄一起做的下游分析 |
+| 演化与生命树 | [natures-experiments](https://github.com/Xuzhen-Li/natures-experiments)，互动生命树，配有可旋转的古地球、27 个地质纪和 29 个极端演化代表物种（[在线探索](https://xuzhen-li.github.io/natures-experiments/)） |
 | 开放研究方向 | [vitis-open-directions](https://github.com/Xuzhen-Li/vitis-open-directions)，仅使用公开数据的葡萄（*Vitis*）基因组学研究方向，每个都是从下载到出图的可运行方案 |
 
 ## 工具与技能

@@ -7,14 +7,23 @@ English | [中文](README.zh.md)
 
 I study plant paleogenomics and the population genetics of grapevine and other perennial plants.
 
-The public repositories here are mostly notes, catalogues and pipelines for Vitis pangenomes, gene annotation, capture-panel genotyping, and ancient DNA. There is also a book on classic genomics theories, a publication-figure gallery, and a few small analysis tools.
+The public repositories here are mostly notes, catalogues and pipelines for Vitis pangenomes, gene annotation, capture-panel genotyping, and ancient DNA. There is also a book on classic genomics theories, a publication-figure gallery, a few small analysis tools, and Nature's Experiments, an interactive explorer of the tree of life and species shaped by extreme evolution.
 
-[ORCID 0000-0003-3670-6657](https://orcid.org/0000-0003-3670-6657) | [paper-viz gallery](https://xuzhen-li.github.io/paper-viz/) | [grapeancestry demo](https://xuzhen-li.github.io/grapeancestry/demo/results/ramos2019_np.batch.report.html)
+[ORCID 0000-0003-3670-6657](https://orcid.org/0000-0003-3670-6657) | [paper-viz gallery](https://xuzhen-li.github.io/paper-viz/) | [grapeancestry demo](https://xuzhen-li.github.io/grapeancestry/demo/results/ramos2019_np.batch.report.html) | [Nature's Experiments](https://xuzhen-li.github.io/natures-experiments/)
 
 ## Featured
 
 <table>
   <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/natures-experiments">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-natures-experiments-dark.png">
+          <img alt="natures-experiments: interactive tree of life, paleo-Earth and extreme-evolution species" src="assets/card-natures-experiments-light.png">
+        </picture>
+      </a><br>
+      An interactive tree of life with a rotating paleo-Earth, a timeline of 27 geological periods, and 29 extreme-evolution species across animals, plants and fungi. <a href="https://xuzhen-li.github.io/natures-experiments/">Live site</a>.
+    </td>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/paper-viz">
         <picture>
@@ -24,6 +33,8 @@ The public repositories here are mostly notes, catalogues and pipelines for Viti
       </a><br>
       Run R figure templates to generate vector PDFs and 600 dpi PNGs, with a browsable web gallery.
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-pangenome">
         <picture>
@@ -33,8 +44,6 @@ The public repositories here are mostly notes, catalogues and pipelines for Viti
       </a><br>
       Scripts and workflows for Vitis pangenome graphs, presence/absence variation, and mixed-variant dosage analysis.
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/gene-structure-annotation">
         <picture>
@@ -44,6 +53,8 @@ The public repositories here are mostly notes, catalogues and pipelines for Viti
       </a><br>
       A study guide and tool catalogue for plant gene structure annotation, using grapevine as the worked example.
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/gene-function-annotation">
         <picture>
@@ -53,8 +64,6 @@ The public repositories here are mostly notes, catalogues and pipelines for Viti
       </a><br>
       A study guide and tool catalogue for plant protein function annotation, using grapevine as the worked example.
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/grapeancestry">
         <picture>
@@ -64,6 +73,8 @@ The public repositories here are mostly notes, catalogues and pipelines for Viti
       </a><br>
       Map new grapevine samples to a frozen 167K capture panel and generate interactive HTML reports.
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-open-directions">
         <picture>
@@ -73,8 +84,6 @@ The public repositories here are mostly notes, catalogues and pipelines for Viti
       </a><br>
       Grapevine (Vitis) genomics research directions using only public data, each structured as a runnable plan from download to figures.
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/genomics-theory-book">
         <picture>
@@ -84,6 +93,8 @@ The public repositories here are mostly notes, catalogues and pipelines for Viti
       </a><br>
       A book on classic genetics and genomics theories, with a reading copy on the <a href="https://github.com/Xuzhen-Li/genomics-theory-book/wiki">Wiki</a>.
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/TE-Lib">
         <picture>
@@ -92,6 +103,15 @@ The public repositories here are mostly notes, catalogues and pipelines for Viti
         </picture>
       </a><br>
       A library of transposable-element knowledge, software and workflows, with grapevine as the worked example.
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/qbar">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-qbar-dark.png">
+          <img alt="qbar: ADMIXTURE bar plots" src="assets/card-qbar-light.png">
+        </picture>
+      </a><br>
+      Sort ADMIXTURE Q files, align clusters across K, and draw structure bar plots.
     </td>
   </tr>
 </table>
@@ -105,6 +125,7 @@ The public repositories here are mostly notes, catalogues and pipelines for Viti
 | Population genetics | [qbar](https://github.com/Xuzhen-Li/qbar); [TrioConcordance](https://github.com/Xuzhen-Li/TrioConcordance); [genomics-theory-book](https://github.com/Xuzhen-Li/genomics-theory-book), a book on classic genetics and genomics theories, with a reading copy on the [Wiki](https://github.com/Xuzhen-Li/genomics-theory-book/wiki); [vitis-popgen](https://github.com/Xuzhen-Li/vitis-popgen), a methods catalogue for *Vitis* population structure, gene flow, domestication, selection, demography, and related analyses on public or published data |
 | Capture-panel genotyping | [grapeancestry](https://github.com/Xuzhen-Li/grapeancestry); [grapevine-chip](https://github.com/Xuzhen-Li/grapevine-chip); [gtbs-chip-service-kit](https://github.com/Xuzhen-Li/gtbs-chip-service-kit) |
 | Ancient DNA | [grapevine-adna](https://github.com/Xuzhen-Li/grapevine-adna), a methods catalogue for *Vitis* ancient DNA, covering sampling, clean-room practice, extraction, library preparation, capture or shotgun sequencing, preprocessing, mapping, damage authentication, contamination, low-coverage genotyping, dating, and downstream analyses alongside modern grapes |
+| Evolution and the tree of life | [natures-experiments](https://github.com/Xuzhen-Li/natures-experiments), an interactive tree of life with a rotating paleo-Earth, 27 geological periods and 29 extreme-evolution species ([live site](https://xuzhen-li.github.io/natures-experiments/)) |
 | Open directions | [vitis-open-directions](https://github.com/Xuzhen-Li/vitis-open-directions), grapevine (*Vitis*) genomics research directions using only public data, each a runnable plan from download to figures |
 
 ## Tools and skills
