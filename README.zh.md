@@ -244,7 +244,7 @@
 | [concept-learning](https://github.com/Xuzhen-Li/concept-learning) | 用于编写生物学概念课与简短教学系列的 Cursor 技能。 |
 | [famous-people](https://github.com/Xuzhen-Li/famous-people) | 从公开来源整理研究者资料并逐条标出处，便于选导师或找合作者，支持可选的微信长文模式。 |
 | [natures-experiments](https://github.com/Xuzhen-Li/natures-experiments) | 互动生命树，配有可旋转的古地球、27 个地质纪和 29 个极端演化代表物种（[在线探索](https://xuzhen-li.github.io/natures-experiments/)）。 |
-| [awesome-astra-science](https://github.com/Xuzhen-Li/awesome-astra-science) | 由 AI 模型生成的演示与图表合集。 |
+| [awesome-built-by-ai](https://github.com/Xuzhen-Li/awesome-built-by-ai) | 精选由 AI 模型和编程智能体做出来的开源项目、游戏、工具与演示。 |
 | [cursor-state-vscdb](https://github.com/Xuzhen-Li/cursor-state-vscdb) | 用于诊断因 state.vscdb SQLite 文件过大导致的 macOS 版 Cursor 冻结的笔记与脚本。 |
 | [multi-bot-agent-framework](https://github.com/Xuzhen-Li/multi-bot-agent-framework) | 用于在共享 bot 池中每次分配一个角色的 Cursor 技能。 |
 
