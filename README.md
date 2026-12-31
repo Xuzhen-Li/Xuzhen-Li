@@ -7,13 +7,21 @@ English | [中文](README.zh.md)
 
 I study plant paleogenomics and the population genetics of grapevine and other perennial plants.
 
-The public repositories here are mostly illustrated books, notes, catalogues and pipelines for Vitis genomes and pangenomes, gene annotation, transposable elements, genotyping by target sequencing chips, and ancient DNA. There is also a book on classic genomics theories, a publication-figure gallery, a few small analysis tools, and Nature's Experiments, an interactive explorer of the tree of life and species shaped by extreme evolution.
+Most of the repositories here are illustrated books and method catalogues on *Vitis* genomes, pangenomes, gene annotation, transposable elements, target-sequencing chips and ancient DNA. There is also a book on classic genomics theory, a gallery of paper-figure templates, and a few small analysis tools.
+
+If you are new here, start with one of these:
+
+- [TE-Lib](https://github.com/Xuzhen-Li/TE-Lib), a library of transposable-element knowledge, software and workflows, with grapevine as the worked example.
+- [genomics-theory-book](https://github.com/Xuzhen-Li/genomics-theory-book), classic genetics and genomics theories and how well each has held up. Read it on the [Wiki](https://github.com/Xuzhen-Li/genomics-theory-book/wiki).
+- [vitis-open-directions](https://github.com/Xuzhen-Li/vitis-open-directions), 38 grapevine research projects that use public data only, each with a plan from download to figures.
+- [qbar](https://github.com/Xuzhen-Li/qbar), which sorts ADMIXTURE Q files, aligns clusters across K and draws structure bar plots. It ships a demo you can run.
+- [paper-viz](https://github.com/Xuzhen-Li/paper-viz), R templates for paper figures, browsable in the [gallery](https://xuzhen-li.github.io/paper-viz/).
 
 [ORCID 0000-0003-3670-6657](https://orcid.org/0000-0003-3670-6657) | [paper-viz gallery](https://xuzhen-li.github.io/paper-viz/) | [grapeancestry demo](https://xuzhen-li.github.io/grapeancestry/demo/results/ramos2019_np.batch.report.html) | [Nature's Experiments](https://xuzhen-li.github.io/natures-experiments/)
 
 ## Illustrated books and knowledge bases
 
-![Illustrated books and guides](https://img.shields.io/badge/Illustrated_books_and_guides-4_repos-119B76?style=flat-square)
+### Illustrated books and guides
 
 <table>
   <tr>
@@ -58,7 +66,7 @@ The public repositories here are mostly illustrated books, notes, catalogues and
   </tr>
 </table>
 
-![Grapevine knowledge bases](https://img.shields.io/badge/Grapevine_knowledge_bases-4_repos-595594?style=flat-square)
+### Grapevine knowledge bases
 
 <table>
   <tr>
@@ -103,7 +111,7 @@ The public repositories here are mostly illustrated books, notes, catalogues and
   </tr>
 </table>
 
-![Research directions and selection](https://img.shields.io/badge/Research_directions_and_selection-3_repos-0E7490?style=flat-square)
+### Research directions and selection
 
 <table>
   <tr>
@@ -190,8 +198,6 @@ The public repositories here are mostly illustrated books, notes, catalogues and
 
 ### Grape genome
 
-![Grape genome](https://img.shields.io/badge/Grape_genome-6_repos-119B76?style=flat-square)
-
 | Repository | What it does |
 | --- | --- |
 | [vitis-pangenome](https://github.com/Xuzhen-Li/vitis-pangenome) | Illustrated knowledge base for Vitis pangenome graphs, presence/absence variation, and mixed-variant dosage analysis. |
@@ -203,8 +209,6 @@ The public repositories here are mostly illustrated books, notes, catalogues and
 
 ### Genotyping by target sequencing chips
 
-![Genotyping by target sequencing chips](https://img.shields.io/badge/Genotyping_by_target_sequencing_chips-3_repos-595594?style=flat-square)
-
 | Repository | What it does |
 | --- | --- |
 | [grapeancestry](https://github.com/Xuzhen-Li/grapeancestry) | 167K grapevine capture panel companion: ancestry, identity, PCA, colour GS. |
@@ -212,8 +216,6 @@ The public repositories here are mostly illustrated books, notes, catalogues and
 | [gtbs-chip-service-kit](https://github.com/Xuzhen-Li/gtbs-chip-service-kit) | Register an existing genotyping chip as a profile and check it. |
 
 ### Population genetics
-
-![Population genetics](https://img.shields.io/badge/Population_genetics-4_repos-F77E12?style=flat-square)
 
 | Repository | What it does |
 | --- | --- |
@@ -224,15 +226,11 @@ The public repositories here are mostly illustrated books, notes, catalogues and
 
 ### Ancient DNA
 
-![Ancient DNA](https://img.shields.io/badge/Ancient_DNA-1_repo-CC312C?style=flat-square)
-
 | Repository | What it does |
 | --- | --- |
 | [grapevine-adna](https://github.com/Xuzhen-Li/grapevine-adna) | Illustrated methods catalogue for *Vitis* ancient DNA, covering sampling, clean-room practice, extraction, library preparation, capture or shotgun sequencing, mapping, damage authentication, contamination, low-coverage genotyping, dating and downstream analyses. |
 
 ### Tools and skills
-
-![Tools and skills](https://img.shields.io/badge/Tools_and_skills-11_repos-1F72AE?style=flat-square)
 
 | Repository | What it does |
 | --- | --- |
@@ -247,6 +245,7 @@ The public repositories here are mostly illustrated books, notes, catalogues and
 | [awesome-built-by-ai](https://github.com/Xuzhen-Li/awesome-built-by-ai) | A curated list of open-source projects, games, tools, and demos built by AI models and coding agents. |
 | [cursor-state-vscdb](https://github.com/Xuzhen-Li/cursor-state-vscdb) | Notes and scripts for diagnosing macOS Cursor freezes caused by an oversized state.vscdb SQLite file. |
 | [multi-bot-agent-framework](https://github.com/Xuzhen-Li/multi-bot-agent-framework) | A Cursor skill for assigning one role at a time across a shared bot pool. |
+| [topic-to-keynote](https://github.com/Xuzhen-Li/topic-to-keynote) | From a research topic to an Apple Keynote deck: ask questions, gather sources, write the talk as markdown, then build the deck on the Classic White theme. |
 
 ## Contact
 
