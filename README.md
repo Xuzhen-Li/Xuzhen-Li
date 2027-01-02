@@ -145,6 +145,13 @@ If you are new here, start with one of these:
       An interactive tree of life with a rotating paleo-Earth, a timeline of 27 geological periods, and 29 extreme-evolution species across animals, plants and fungi. <a href="https://xuzhen-li.github.io/natures-experiments/">Live site</a>.
     </td>
     <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/famous-people">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-famous-people.png">
+          <img alt="famous-people: cited profiles of people from public sources" src="assets/redesign/card-famous-people.png">
+        </picture>
+      </a><br>
+      Build a cited profile of a researcher or another person from public sources, useful for choosing an advisor or collaborator.
     </td>
   </tr>
 </table>
@@ -190,6 +197,84 @@ If you are new here, start with one of these:
         </picture>
       </a><br>
       Turn one local research PDF into an illustrated reading note in Chinese, while the PDF library stays on your machine.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/TrioConcordance">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-TrioConcordance.png">
+          <img alt="TrioConcordance: genotype concordance across three datasets" src="assets/redesign/card-TrioConcordance.png">
+        </picture>
+      </a><br>
+      Compare genotypes across three independent datasets, locus by locus and sample by sample, and find where they disagree.
+    </td>
+    <td width="50%">
+    </td>
+  </tr>
+</table>
+
+## AI agent tools and skills
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/literature-review-skills">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-literature-review-skills.png">
+          <img alt="literature-review-skills: literature review with source-linked claims and human checkpoints" src="assets/redesign/card-literature-review-skills.png">
+        </picture>
+      </a><br>
+      Agent skills for writing a literature review, pausing for human approval and linking every claim to a stored source.
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/topic-to-keynote">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-topic-to-keynote.png">
+          <img alt="topic-to-keynote: research topic to Markdown to Keynote presentation" src="assets/redesign/card-topic-to-keynote.png">
+        </picture>
+      </a><br>
+      Turn a research topic into an Apple Keynote deck by gathering sources, writing the talk in Markdown and checking each stage.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/patent-drafting-skills">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-patent-drafting-skills.png">
+          <img alt="patent-drafting-skills: invention to patent drafts for China, the US and PCT" src="assets/redesign/card-patent-drafting-skills.png">
+        </picture>
+      </a><br>
+      Agent skills for drafting invention patents for China, the US and PCT applications, and exporting them as Word files.
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/concept-learning">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-concept-learning.png">
+          <img alt="concept-learning: writing biology and evolution concept lessons" src="assets/redesign/card-concept-learning.png">
+        </picture>
+      </a><br>
+      A skill for writing biology and evolution lessons that explain a mechanism, work through an example and state where the concept stops applying.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/multi-bot-agent-framework">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-multi-bot-agent-framework.png">
+          <img alt="multi-bot-agent-framework: dividing work among AI agents" src="assets/redesign/card-multi-bot-agent-framework.png">
+        </picture>
+      </a><br>
+      Rules and a small script for dividing work among AI agents, with separate roles for planning, writing and review.
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/awesome-built-by-ai">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-awesome-built-by-ai.png">
+          <img alt="awesome-built-by-ai: curated list of projects built by AI" src="assets/redesign/card-awesome-built-by-ai.png">
+        </picture>
+      </a><br>
+      A curated list of open-source software, games, tools and demos built by AI models and coding agents, each linked to its source.
     </td>
   </tr>
 </table>
