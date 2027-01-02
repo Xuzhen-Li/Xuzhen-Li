@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="Banner: Xuzhen Li, Plant paleogenomics and grapevine population genetics" src="assets/banner-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/banner.png">
+  <img alt="Banner: Xuzhen Li, Plant paleogenomics and grapevine population genetics" src="assets/redesign/banner.png">
 </picture>
 
 [English](README.md) | 中文
@@ -27,8 +27,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/TE-Lib">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-TE-Lib-dark.png">
-          <img alt="TE-Lib: transposable-element knowledge and workflows" src="assets/card-TE-Lib-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-TE-Lib.png">
+          <img alt="TE-Lib: transposable-element knowledge and workflows" src="assets/redesign/card-TE-Lib.png">
         </picture>
       </a><br>
       带插图的转座元件知识、软件与流程库，以葡萄作为实例。
@@ -36,8 +36,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/genomics-theory-book">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-genomics-theory-book-dark.png">
-          <img alt="genomics-theory-book: classic genetics and genomics theories" src="assets/card-genomics-theory-book-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-genomics-theory-book.png">
+          <img alt="genomics-theory-book: classic genetics and genomics theories" src="assets/redesign/card-genomics-theory-book.png">
         </picture>
       </a><br>
       带插图的经典遗传学与基因组学理论书，可在 <a href="https://github.com/Xuzhen-Li/genomics-theory-book/wiki">Wiki</a> 阅读。
@@ -47,8 +47,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/gene-structure-annotation">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-gene-structure-annotation-dark.png">
-          <img alt="gene-structure-annotation: plant gene models and annotation guide" src="assets/card-gene-structure-annotation-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-gene-structure-annotation.png">
+          <img alt="gene-structure-annotation: plant gene models and annotation guide" src="assets/redesign/card-gene-structure-annotation.png">
         </picture>
       </a><br>
       带插图的植物基因结构注释学习指南与工具目录，以葡萄作为实例。
@@ -56,8 +56,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/gene-function-annotation">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-gene-function-annotation-dark.png">
-          <img alt="gene-function-annotation: plant protein function labels" src="assets/card-gene-function-annotation-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-gene-function-annotation.png">
+          <img alt="gene-function-annotation: plant protein function labels" src="assets/redesign/card-gene-function-annotation.png">
         </picture>
       </a><br>
       带插图的植物蛋白功能注释学习指南与工具目录，以葡萄作为实例。
@@ -71,8 +71,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/grapevine-adna">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-grapevine-adna-dark.png">
-          <img alt="grapevine-adna: ancient-DNA methods and notes for Vitis" src="assets/card-grapevine-adna-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-grapevine-adna.png">
+          <img alt="grapevine-adna: ancient-DNA methods and notes for Vitis" src="assets/redesign/card-grapevine-adna.png">
         </picture>
       </a><br>
       带插图的 <em>Vitis</em> 古 DNA 方法目录，从采样、提取一直讲到损伤验证、污染核查和下游分析。
@@ -80,8 +80,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-popgen">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-vitis-popgen-dark.png">
-          <img alt="vitis-popgen: Vitis population genetics and domestication" src="assets/card-vitis-popgen-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-vitis-popgen.png">
+          <img alt="vitis-popgen: Vitis population genetics and domestication" src="assets/redesign/card-vitis-popgen.png">
         </picture>
       </a><br>
       带插图的 <em>Vitis</em> 群体结构、基因流、驯化、选择与群体动态历史方法目录。
@@ -91,8 +91,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/grapevine-plastid">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-grapevine-plastid-dark.png">
-          <img alt="grapevine-plastid: grapevine chloroplast and mitochondrial genomes" src="assets/card-grapevine-plastid-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-grapevine-plastid.png">
+          <img alt="grapevine-plastid: grapevine chloroplast and mitochondrial genomes" src="assets/redesign/card-grapevine-plastid.png">
         </picture>
       </a><br>
       带插图的葡萄叶绿体与线粒体基因组知识图谱，包含工具、参考路线和注明出处的图。
@@ -100,8 +100,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-pangenome">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-vitis-pangenome-dark.png">
-          <img alt="vitis-pangenome: pangenome graphs and workflows" src="assets/card-vitis-pangenome-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-vitis-pangenome.png">
+          <img alt="vitis-pangenome: pangenome graphs and workflows" src="assets/redesign/card-vitis-pangenome.png">
         </picture>
       </a><br>
       带插图的 Vitis 泛基因组知识库，介绍泛基因组图、存在与缺失变异（PAV）以及混合变异的剂量分析。
@@ -115,8 +115,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-open-directions">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-vitis-open-directions-dark.png">
-          <img alt="vitis-open-directions: Grapevine (Vitis) genomics research directions that use public data only, each a runnable plan from download to figures" src="assets/card-vitis-open-directions-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-vitis-open-directions.png">
+          <img alt="vitis-open-directions: Grapevine (Vitis) genomics research directions that use public data only, each a runnable plan from download to figures" src="assets/redesign/card-vitis-open-directions.png">
         </picture>
       </a><br>
       只用公开数据的葡萄（<em>Vitis</em>）基因组学研究方向，每个项目都整理成了从下载到出图的可执行计划。
@@ -124,8 +124,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/grapevine-chip">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-grapevine-chip-dark.png">
-          <img alt="grapevine-chip: grapevine capture-array and 167K chip design" src="assets/card-grapevine-chip-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-grapevine-chip.png">
+          <img alt="grapevine-chip: grapevine capture-array and 167K chip design" src="assets/redesign/card-grapevine-chip.png">
         </picture>
       </a><br>
       葡萄捕获芯片与 167K 芯片的设计笔记和分步页面，每一步都配有插图。
@@ -135,8 +135,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/natures-experiments">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-natures-experiments-dark.png">
-          <img alt="natures-experiments: interactive tree of life, paleo-Earth and extreme-evolution species" src="assets/card-natures-experiments-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-natures-experiments.png">
+          <img alt="natures-experiments: interactive tree of life, paleo-Earth and extreme-evolution species" src="assets/redesign/card-natures-experiments.png">
         </picture>
       </a><br>
       一棵可交互的生命之树，配有可旋转的古地球、一条包含 27 个地质年代的时间轴，还有跨越动物、植物和真菌的 29 个极端演化物种。<a href="https://xuzhen-li.github.io/natures-experiments/">在线访问</a>。
@@ -153,8 +153,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/paper-viz">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-paper-viz-dark.png">
-          <img alt="paper-viz: R figure templates" src="assets/card-paper-viz-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-paper-viz.png">
+          <img alt="paper-viz: R figure templates" src="assets/redesign/card-paper-viz.png">
         </picture>
       </a><br>
       运行 R 图表模板即可生成矢量 PDF 和 600 dpi PNG，配有可浏览的网页图库。
@@ -162,8 +162,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/grapeancestry">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-grapeancestry-dark.png">
-          <img alt="grapeancestry: 167K grapevine capture panel companion" src="assets/card-grapeancestry-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-grapeancestry.png">
+          <img alt="grapeancestry: 167K grapevine capture panel companion" src="assets/redesign/card-grapeancestry.png">
         </picture>
       </a><br>
       把新的葡萄样本比对到固定的 167K 捕获面板，并生成交互式 HTML 报告。
@@ -173,8 +173,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/qbar">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-qbar-dark.png">
-          <img alt="qbar: ADMIXTURE bar plots" src="assets/card-qbar-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-qbar.png">
+          <img alt="qbar: ADMIXTURE bar plots" src="assets/redesign/card-qbar.png">
         </picture>
       </a><br>
       给 ADMIXTURE Q 文件排序、跨 K 值对齐聚类，并画结构柱状图。
@@ -182,8 +182,8 @@
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/paper-reading">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-paper-reading-dark.png">
-          <img alt="paper-reading: local PDF to Chinese illustrated reading note" src="assets/card-paper-reading-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-paper-reading.png">
+          <img alt="paper-reading: local PDF to Chinese illustrated reading note" src="assets/redesign/card-paper-reading.png">
         </picture>
       </a><br>
       把本地单篇科研 PDF 转成带插图的中文精读笔记，PDF 文献库全程留在你自己的电脑上。

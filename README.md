@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="Banner: Xuzhen Li, Plant paleogenomics and grapevine population genetics" src="assets/banner-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/banner.png">
+  <img alt="Banner: Xuzhen Li, Plant paleogenomics and grapevine population genetics" src="assets/redesign/banner.png">
 </picture>
 
 English | [中文](README.zh.md)
@@ -28,8 +28,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/TE-Lib">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-TE-Lib-dark.png">
-          <img alt="TE-Lib: transposable-element knowledge and workflows" src="assets/card-TE-Lib-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-TE-Lib.png">
+          <img alt="TE-Lib: transposable-element knowledge and workflows" src="assets/redesign/card-TE-Lib.png">
         </picture>
       </a><br>
       An illustrated library of transposable-element knowledge, software and workflows, with grapevine as the worked example.
@@ -37,8 +37,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/genomics-theory-book">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-genomics-theory-book-dark.png">
-          <img alt="genomics-theory-book: classic genetics and genomics theories" src="assets/card-genomics-theory-book-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-genomics-theory-book.png">
+          <img alt="genomics-theory-book: classic genetics and genomics theories" src="assets/redesign/card-genomics-theory-book.png">
         </picture>
       </a><br>
       An illustrated book on classic genetics and genomics theories, with a reading copy on the <a href="https://github.com/Xuzhen-Li/genomics-theory-book/wiki">Wiki</a>.
@@ -48,8 +48,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/gene-structure-annotation">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-gene-structure-annotation-dark.png">
-          <img alt="gene-structure-annotation: plant gene models and annotation guide" src="assets/card-gene-structure-annotation-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-gene-structure-annotation.png">
+          <img alt="gene-structure-annotation: plant gene models and annotation guide" src="assets/redesign/card-gene-structure-annotation.png">
         </picture>
       </a><br>
       An illustrated study guide and tool catalogue for plant gene structure annotation, using grapevine as the worked example.
@@ -57,8 +57,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/gene-function-annotation">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-gene-function-annotation-dark.png">
-          <img alt="gene-function-annotation: plant protein function labels" src="assets/card-gene-function-annotation-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-gene-function-annotation.png">
+          <img alt="gene-function-annotation: plant protein function labels" src="assets/redesign/card-gene-function-annotation.png">
         </picture>
       </a><br>
       An illustrated study guide and tool catalogue for plant protein function annotation, using grapevine as the worked example.
@@ -73,8 +73,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/grapevine-adna">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-grapevine-adna-dark.png">
-          <img alt="grapevine-adna: ancient-DNA methods and notes for Vitis" src="assets/card-grapevine-adna-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-grapevine-adna.png">
+          <img alt="grapevine-adna: ancient-DNA methods and notes for Vitis" src="assets/redesign/card-grapevine-adna.png">
         </picture>
       </a><br>
       An illustrated methods catalogue for <em>Vitis</em> ancient DNA, from sampling and extraction to damage authentication, contamination checks and downstream analysis.
@@ -82,8 +82,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-popgen">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-vitis-popgen-dark.png">
-          <img alt="vitis-popgen: Vitis population genetics and domestication" src="assets/card-vitis-popgen-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-vitis-popgen.png">
+          <img alt="vitis-popgen: Vitis population genetics and domestication" src="assets/redesign/card-vitis-popgen.png">
         </picture>
       </a><br>
       An illustrated methods catalogue for <em>Vitis</em> population structure, gene flow, domestication, selection and demography.
@@ -93,8 +93,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/grapevine-plastid">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-grapevine-plastid-dark.png">
-          <img alt="grapevine-plastid: grapevine chloroplast and mitochondrial genomes" src="assets/card-grapevine-plastid-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-grapevine-plastid.png">
+          <img alt="grapevine-plastid: grapevine chloroplast and mitochondrial genomes" src="assets/redesign/card-grapevine-plastid.png">
         </picture>
       </a><br>
       An illustrated knowledge map of grapevine chloroplast and mitochondrial genomes, with tools, a reference route and cited figures.
@@ -102,8 +102,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-pangenome">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-vitis-pangenome-dark.png">
-          <img alt="vitis-pangenome: pangenome graphs and workflows" src="assets/card-vitis-pangenome-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-vitis-pangenome.png">
+          <img alt="vitis-pangenome: pangenome graphs and workflows" src="assets/redesign/card-vitis-pangenome.png">
         </picture>
       </a><br>
       An illustrated knowledge base for Vitis pangenome graphs, presence/absence variation and mixed-variant dosage analysis.
@@ -118,8 +118,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/vitis-open-directions">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-vitis-open-directions-dark.png">
-          <img alt="vitis-open-directions: Grapevine (Vitis) genomics research directions that use public data only, each a runnable plan from download to figures" src="assets/card-vitis-open-directions-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-vitis-open-directions.png">
+          <img alt="vitis-open-directions: Grapevine (Vitis) genomics research directions that use public data only, each a runnable plan from download to figures" src="assets/redesign/card-vitis-open-directions.png">
         </picture>
       </a><br>
       Grapevine (<em>Vitis</em>) genomics research directions using only public data, each structured as a runnable plan from download to figures.
@@ -127,8 +127,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/grapevine-chip">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-grapevine-chip-dark.png">
-          <img alt="grapevine-chip: grapevine capture-array and 167K chip design" src="assets/card-grapevine-chip-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-grapevine-chip.png">
+          <img alt="grapevine-chip: grapevine capture-array and 167K chip design" src="assets/redesign/card-grapevine-chip.png">
         </picture>
       </a><br>
       Design notes and step-by-step pages for the grapevine capture array and the 167K chip, with figures for each step.
@@ -138,8 +138,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/natures-experiments">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-natures-experiments-dark.png">
-          <img alt="natures-experiments: interactive tree of life, paleo-Earth and extreme-evolution species" src="assets/card-natures-experiments-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-natures-experiments.png">
+          <img alt="natures-experiments: interactive tree of life, paleo-Earth and extreme-evolution species" src="assets/redesign/card-natures-experiments.png">
         </picture>
       </a><br>
       An interactive tree of life with a rotating paleo-Earth, a timeline of 27 geological periods, and 29 extreme-evolution species across animals, plants and fungi. <a href="https://xuzhen-li.github.io/natures-experiments/">Live site</a>.
@@ -156,8 +156,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/paper-viz">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-paper-viz-dark.png">
-          <img alt="paper-viz: R figure templates" src="assets/card-paper-viz-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-paper-viz.png">
+          <img alt="paper-viz: R figure templates" src="assets/redesign/card-paper-viz.png">
         </picture>
       </a><br>
       Run R figure templates to generate vector PDFs and 600 dpi PNGs, with a browsable web gallery.
@@ -165,8 +165,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/grapeancestry">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-grapeancestry-dark.png">
-          <img alt="grapeancestry: 167K grapevine capture panel companion" src="assets/card-grapeancestry-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-grapeancestry.png">
+          <img alt="grapeancestry: 167K grapevine capture panel companion" src="assets/redesign/card-grapeancestry.png">
         </picture>
       </a><br>
       Map new grapevine samples to a frozen 167K capture panel and generate interactive HTML reports.
@@ -176,8 +176,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/qbar">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-qbar-dark.png">
-          <img alt="qbar: ADMIXTURE bar plots" src="assets/card-qbar-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-qbar.png">
+          <img alt="qbar: ADMIXTURE bar plots" src="assets/redesign/card-qbar.png">
         </picture>
       </a><br>
       Sort ADMIXTURE Q files, align clusters across K, and draw structure bar plots.
@@ -185,8 +185,8 @@ If you are new here, start with one of these:
     <td width="50%">
       <a href="https://github.com/Xuzhen-Li/paper-reading">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-paper-reading-dark.png">
-          <img alt="paper-reading: local PDF to Chinese illustrated reading note" src="assets/card-paper-reading-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-paper-reading.png">
+          <img alt="paper-reading: local PDF to Chinese illustrated reading note" src="assets/redesign/card-paper-reading.png">
         </picture>
       </a><br>
       Turn one local research PDF into an illustrated reading note in Chinese, while the PDF library stays on your machine.
