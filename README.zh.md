@@ -142,6 +142,13 @@
       一棵可交互的生命之树，配有可旋转的古地球、一条包含 27 个地质年代的时间轴，还有跨越动物、植物和真菌的 29 个极端演化物种。<a href="https://xuzhen-li.github.io/natures-experiments/">在线访问</a>。
     </td>
     <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/famous-people">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-famous-people.png">
+          <img alt="famous-people: cited profiles of people from public sources" src="assets/redesign/card-famous-people.png">
+        </picture>
+      </a><br>
+      根据公开资料整理研究者或其他人物的简介，每条内容都注明出处，可以用来挑选导师或合作者。
     </td>
   </tr>
 </table>
@@ -187,6 +194,84 @@
         </picture>
       </a><br>
       把本地单篇科研 PDF 转成带插图的中文精读笔记，PDF 文献库全程留在你自己的电脑上。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/TrioConcordance">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-TrioConcordance.png">
+          <img alt="TrioConcordance: genotype concordance across three datasets" src="assets/redesign/card-TrioConcordance.png">
+        </picture>
+      </a><br>
+      逐位点、逐样本比较三个独立数据集的基因型，找出一致和不一致的地方。
+    </td>
+    <td width="50%">
+    </td>
+  </tr>
+</table>
+
+## AI agent 工具与 skills
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/literature-review-skills">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-literature-review-skills.png">
+          <img alt="literature-review-skills: literature review with source-linked claims and human checkpoints" src="assets/redesign/card-literature-review-skills.png">
+        </picture>
+      </a><br>
+      一套写文献综述的 agent skills，关键步骤会停下来等人工确认，每条结论都能对应到已保存的文献。
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/topic-to-keynote">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-topic-to-keynote.png">
+          <img alt="topic-to-keynote: research topic to Markdown to Keynote presentation" src="assets/redesign/card-topic-to-keynote.png">
+        </picture>
+      </a><br>
+      把研究课题做成 Apple Keynote 演示文稿：先收集资料，再用 Markdown 写好讲稿，每一步检查通过后再继续。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/patent-drafting-skills">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-patent-drafting-skills.png">
+          <img alt="patent-drafting-skills: invention to patent drafts for China, the US and PCT" src="assets/redesign/card-patent-drafting-skills.png">
+        </picture>
+      </a><br>
+      一套撰写发明专利的 agent skills，支持中国、美国和 PCT 国际申请，并能导出 Word 文件。
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/concept-learning">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-concept-learning.png">
+          <img alt="concept-learning: writing biology and evolution concept lessons" src="assets/redesign/card-concept-learning.png">
+        </picture>
+      </a><br>
+      用来写生物学和进化概念课的 skill，讲清机制，给出例子，并说明这个概念的适用范围。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/multi-bot-agent-framework">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-multi-bot-agent-framework.png">
+          <img alt="multi-bot-agent-framework: dividing work among AI agents" src="assets/redesign/card-multi-bot-agent-framework.png">
+        </picture>
+      </a><br>
+      一套多智能体分工规则和一个小脚本，分别安排规划、写作和审核的角色。
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Xuzhen-Li/awesome-built-by-ai">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/redesign/card-awesome-built-by-ai.png">
+          <img alt="awesome-built-by-ai: curated list of projects built by AI" src="assets/redesign/card-awesome-built-by-ai.png">
+        </picture>
+      </a><br>
+      一份精选清单，收录 AI 模型和编程 agent 做出来的开源软件、游戏、工具和 demo，每条都附有来源链接。
     </td>
   </tr>
 </table>
